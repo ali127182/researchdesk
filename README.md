@@ -1,9 +1,14 @@
+
 # ResearchDesk
 ### Your Personal Research & Project Management Workspace
 
 ResearchDesk is a desktop application designed to help researchers, academics, students, and professionals organize their research activities, manage projects, and keep important information in one place.
 
 Developed to simplify the research workflow, ResearchDesk brings project management, task tracking, document organization, research notes, personal records, and productivity tools together in a single workspace.
+
+<img width="1913" height="925" alt="RD1" src="https://github.com/user-attachments/assets/79d31c89-3fd3-4178-b1c6-ea9414f46158" />
+<img width="1770" height="924" alt="r-1" src="https://github.com/user-attachments/assets/f51fff42-59df-4318-afd6-6fca99fbc5fc" />
+
 
 ## 🚀 Why ResearchDesk?
 
